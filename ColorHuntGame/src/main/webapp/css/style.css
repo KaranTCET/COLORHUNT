@@ -1,0 +1,56 @@
+body{
+    font-family:Segoe UI;
+    background:linear-gradient(120deg,#667eea,#764ba2);
+}
+.card{
+    width:400px;
+    background:white;
+    padding:30px;
+    margin:100px auto;
+    border-radius:15px;
+    text-align:center;
+}
+input,button{
+    width:90%;
+    padding:12px;
+    margin:8px;
+}
+
+.box, .cell {
+    width: clamp(40px, 12vw, 70px);
+    height: clamp(40px, 12vw, 70px);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.game-card {
+    max-width: 420px;
+    width: 95%;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.35);
+    margin: auto;
+    overflow: hidden;
+    background:white;
+    text-align:center;
+}
+
+.grid {
+    display: grid;
+    gap: 6px;
+    justify-content: center;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.cell {
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cell:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 8px rgba(255,255,255,0.8);
+}
